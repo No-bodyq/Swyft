@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "stellar contract build",
+    "build": "node init && stellar contract build",
     "test": "cargo test --workspace",
     "test:unit": "jest",
     "test:integration": "tsx scripts/test-integration.ts",

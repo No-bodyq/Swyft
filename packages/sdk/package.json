@@ -79,8 +79,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "build": "tsup",
-    "build:check": "tsc --noEmit",
+    "build": "node init && tsup",
+    "build:check": "node init && tsc --noEmit",
     "clean": "rimraf dist",
     "test": "jest",
     "test:cov": "jest --coverage",
